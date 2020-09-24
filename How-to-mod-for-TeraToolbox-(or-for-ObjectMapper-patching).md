@@ -9,6 +9,10 @@ The method we use for Toolbox is to to basically use the "orginal" GPK as a kind
 
 Okay, guide time for a simple texture.
 
+## Video guide
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/DqoEy6Vh_jw/0.jpg)](https://www.youtube.com/watch?v=DqoEy6Vh_jw "Video Guide")
+
+## Text Guide
 ## Step 1 
 Find the orginal GPK/export you want to modify. In my case this is S1UI_SelectServer.gpk in S1Game\CookedPC\Art_Data\Packages\S1UI. 
 
