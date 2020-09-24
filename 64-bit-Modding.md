@@ -1,0 +1,1 @@
+[https://github.com/GoneUp/GPK_RePack/wiki/How-to-mod-for-TeraToolbox-(or-for-ObjectMapper-patching)](Modding for TeraToolbox)
