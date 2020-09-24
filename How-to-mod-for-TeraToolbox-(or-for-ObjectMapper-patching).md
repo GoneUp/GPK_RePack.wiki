@@ -8,36 +8,53 @@ The method we use for Toolbox is to to basically use the "orginal" GPK as a kind
 Okay, guide time for a simple texture.
 
 ## Step 1 
-Find the orginal GPK/export you want to modify. In my case this is S1UI_SelectServer.gpk in S1Game\CookedPC\Art_Data\Packages\S1UI. Open it the normal way. (Menu -> Open)
+Find the orginal GPK/export you want to modify. In my case this is S1UI_SelectServer.gpk in S1Game\CookedPC\Art_Data\Packages\S1UI. 
 
+Open it the normal way. (Menu -> Open)
+![](https://i.ibb.co/hRzKJxH/1.png)
 
 
 ## Step 2:
 Open the corresponding Composite GPK over Menu -> Comopsite GPK -> Load/Show Mapping. Search for SelectServer.
 Here you will multiple entries. Sometimes you need to look a bit around to find the actual data. 
 
+![](https://i.ibb.co/bdqdvqQ/2.png)
 
 
 ## Step 3
 Find the export containing the object you want to modify. In my case want to modify the export SelectServer_I4C, which contains the Tera logo on the login screen. 
+![](https://i.ibb.co/nsqtxQq/3.png)
 
 ## Step 4
 Right click on the export, copy it. 
+
 Now go to the orginal GPK you opened, find the same export.
+
 Right click and paste it.
+
 You now should see the data instead of the a "ObjectRedirector" object.
+
+![](https://i.ibb.co/4ptspSF/41.png)
+![](https://i.ibb.co/pdW7j7Z/42.png)
 
 ## Step 5:
 Save a rebuild here as a backup, to have a copy before altering it further. 
 Either with Menu -> Save (Rebuild Mode) or with Context Menu -> Export -> Package
 
+![](https://i.ibb.co/DtjDMCf/5.png)
 
 ## Step 6
 Now we minimize the GPK. This deletes all unmodified ObjectRedirector Exports.
  Select the package and do Menu -> Minimize.
 
+![](https://i.ibb.co/B3H0HQS/6.png)
+
+
 ## Step 7
 Save/export the final gpk. 
 Done, test it.
+
+
+![](https://i.ibb.co/v1HL7tB/62.png)
 
 
