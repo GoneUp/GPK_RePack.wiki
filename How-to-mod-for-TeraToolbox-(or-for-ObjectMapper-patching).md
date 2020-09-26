@@ -8,7 +8,8 @@ The basic things you need to know are that the "old" orginal gpks in the folder 
 The method we use for Toolbox is to to basically use the "orginal" GPK as a kind of container base, copy actual data you want to mod from the Composite GPK, delete all unchanged entries and let Toolbox do the heavy lifting of including the GPK in the game. Internally the redirect entries in the PkgMapper/ObjectMapper file are patched to not point to the export in the composite GPK. 
 
 Okay, guide time for a simple texture.
-Note: This guide was mainly written for texture or UI replacements. Some parts like Voice or Fonts can be still modded with the old way as the data was not moved.
+
+> Note: This guide was mainly written for texture or UI replacements. Some parts like Voice or Fonts can be still modded with the old way as the data was not moved.
 
 ## Video guide
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/DqoEy6Vh_jw/0.jpg)](https://www.youtube.com/watch?v=DqoEy6Vh_jw "Video Guide")
